@@ -18,6 +18,8 @@ Follow the instructions to extract the program (you can put it on USB, no need t
 
 
 # User instructions
+Use Eclipse as your editor and open the project. It is not suitable in 1 click foe intellij.
+
 If you have Java installed AND added to the windows PATH you can run the .bat files in any directory.
 
 Otherwise via javaPortable (unpacked in <install_location of javaPortable> ):
